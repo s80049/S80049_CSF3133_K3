@@ -1,0 +1,128 @@
+/* Set the font style for the whole page */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Style the header section */
+header{
+    background-color:#155574;
+    color: white;
+    margin: 0 auto;
+    padding: 4px;
+    border-radius: 10px;
+}
+
+/* Add space on the left of the header text */
+header h1, header p{
+    margin-left: 10px;
+}
+
+/* Style all main sections */
+.playerSection,
+.gameSection,
+.score-section,
+.historySection {
+    margin: 8px auto;
+    padding: 10px;
+    background-color: white;
+    border: 1px solid #e5e8eb;
+    border-radius: 5px;
+}
+
+/* Style the buttons */
+button{
+    background-color: #2786bd;
+    color: white;
+    border: none;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 3px;
+    margin-left: 8px;
+    font-size: 13px;    
+    cursor: pointer;
+}
+
+/* Change button colour when the mouse moves over it */
+button:hover{
+    background-color: #809dac;
+}
+
+/* Arrange player and computer choices side by side */
+.versus {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    text-align: center;
+}
+
+/* Style the player and computer headings */
+.versus h3 {
+    margin: 4px 0 8px;
+    font-size: 18px;
+}
+
+/* Set the size and appearance of the game images */
+.versus img {
+    display: block;
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    padding: 8px;
+    background: rgb(141, 139, 139);
+    border-radius: 18px;
+}
+
+/* Style the choice labels */
+.versus p {
+    margin: 7px 0 0 0;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    transform: translateY(-25px);
+}
+
+/* Style the VS text */
+.vs {
+    color: #78838a;
+    font-size: 22px;
+}
+
+/* Make the score section text bold */
+.score-section {
+    font-weight: bold;
+}
+
+/* Add space above the scoreboard */
+.scoreboard {
+    padding-top: 8px;
+}
+
+/* Style the game history table */
+.historySection table{
+    border-collapse: collapse;
+    border: 1px solid black;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/* Style the table headings */
+.historySection table th{
+    padding: 9px;
+    border: 1px solid white;
+    background-color: #155574;
+    color: white;
+    text-align: center;
+}
+
+/* Align the table content to the centre */
+.historySection table tbody{
+    text-align: center;
+}
+
+/* Style the footer section */
+footer{
+    margin-top: 30px;
+    text-align: center;
+    color: rgb(154, 152, 152);
+}
