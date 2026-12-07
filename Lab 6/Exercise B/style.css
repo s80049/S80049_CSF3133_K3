@@ -1,0 +1,91 @@
+/* Style the page background and font */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    margin: 30px;
+}
+
+/* Style the main heading */
+h2 {
+    color: #174b68;
+}
+
+/* Style the form container */
+form {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    padding: 20px;
+    width: 350px;
+}
+
+/* Style the input labels */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Style the input fields */
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+/* Style the buttons */
+button {
+    background-color: #2980b9;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #174b68;
+}
+
+/* Style the grade result */
+#result {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Style the checked date and time */
+#checkedTime {
+    font-size: 14px;
+    color: #555555;
+    margin-top: 0;
+}
+
+/* Style the grade table */
+table {
+    border-collapse: collapse;
+    width: 250px;
+    margin-top: 10px;
+}
+
+/* Add borders and padding to table cells */
+th, td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Style the table header */
+th {
+    background-color: #174b68;
+    color: white;
+}
+
+/* Add alternating row colours */
+tr:nth-child(even) {
+    background-color: #eeeeee;
+}
