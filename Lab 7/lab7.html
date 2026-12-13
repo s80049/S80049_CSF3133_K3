@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Travel Explorer</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="Lab7.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- External JavaScript -->
+    <script src="Lab7.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Side Navigation -->
+    <nav class="sidebar">
+        <h2>Travel Explorer</h2>
+
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#guide">Travel Guide</a>
+        <a href="#signup">Sign Up</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- 1. Transparent Image Text -->
+        <section class="banner" id="home">
+
+            <img src="hero.jpg" alt="Beautiful mountain landscape">
+
+            <div class="banner-text">
+                <h1>Explore the World</h1>
+                <p>Discover New Places, Create New Memories.</p>
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section id="about">
+
+            <h2>About Travel Explorer</h2>
+
+            <p>
+                Travel Explorer is a travel platform that inspires
+                people to discover beautiful destinations around
+                the world. We provide travel inspiration, destination
+                information and useful tips to help travellers
+                plan their journeys.
+            </p>
+
+        </section>
+
+
+        <!-- 2. Automatic Slideshow -->
+        <section id="destinations">
+
+            <h2>Popular Destinations</h2>
+
+            <div class="slideshow">
+
+                <div class="slide">
+                    <img src="slide1.jpg" alt="Beautiful beach">
+                    <div class="caption">Beautiful Beaches</div>
+                </div>
+
+                <div class="slide">
+                    <img src="slide2.jpg" alt="Mountain scenery">
+                    <div class="caption">Mountain Adventures</div>
+                </div>
+
+                <div class="slide">
+                    <img src="slide3.jpg" alt="City at night">
+                    <div class="caption">Amazing Cities</div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 3. Profile Card -->
+        <section id="guide">
+
+            <h2>Meet Our Travel Guide</h2>
+
+            <div class="profile-card">
+
+                <img src="guide.jpg" alt="Travel guide profile">
+
+                <h3>Dines Jagathisan</h3>
+
+                <p class="title">Professional Travel Guide</p>
+
+                <p>
+                    Dines is an experienced travel guide who loves
+                    exploring different countries and sharing
+                    travel experiences. He helps travellers discover
+                    exciting destinations and unforgettable adventures.
+                </p>
+
+                <!-- Social Media Icons -->
+                <div class="social-links">
+
+                    <a href="https://www.facebook.com/"
+                       target="_blank" aria-label="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/"
+                       target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 4. Form on Image -->
+        <section id="signup">
+
+            <h2>Join Our Travel Community</h2>
+
+            <div class="signup-container">
+
+                <div class="form-box">
+
+                    <h3>Create Your Account</h3>
+
+                    <p>Sign up and start your travel journey!</p>
+
+                    <!-- Progress Bar -->
+                    <label>Form Completion Progress</label>
+
+                    <div class="progress-container">
+                        <div class="progress-bar" id="bar"></div>
+                    </div>
+
+                    <p id="percentage">0%</p>
+
+                    <p id="message"></p>
+
+
+                    <!-- Registration Form -->
+                    <form id="signupForm">
+
+                        <label for="name">Full Name:</label>
+
+                        <input type="text" id="name"
+                        placeholder="Enter your name" required>
+
+
+                        <label for="email">Email Address:</label>
+
+                        <input type="email" id="email"
+                        placeholder="Enter your email" required>
+
+
+                        <label for="country">Country:</label>
+
+                        <input type="text" id="country"
+                        placeholder="Enter your country" required>
+
+
+                        <label for="destination">Preferred Destination:</label>
+
+                        <select id="destination" required>
+
+                            <option value="">Select a destination</option>
+                            <option value="Japan">Japan</option>
+                            <option value="South Korea">South Korea</option>
+                            <option value="Switzerland">Switzerland</option>
+                            <option value="Malaysia">Malaysia</option>
+
+                        </select>
+
+                        <button type="submit">Sign Up</button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 5. Collapsible Section -->
+        <section id="faq">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <button class="collapsible">
+                Why should I use Travel Explorer?
+                <span>+</span>
+            </button>
+
+            <div class="content">
+                <p>
+                    Travel Explorer provides destination ideas,
+                    travel inspiration and useful information
+                    to help you plan your trips.
+                </p>
+            </div>
+
+
+            <button class="collapsible">
+                Can I explore different countries?
+                <span>+</span>
+            </button>
+
+            <div class="content">
+                <p>
+                    Yes! You can discover destinations from
+                    different countries around the world.
+                </p>
+            </div>
+
+
+            <button class="collapsible">
+                How can I join the community?
+                <span>+</span>
+            </button>
+
+            <div class="content">
+                <p>
+                    Simply complete the sign-up form to join
+                    our travel community.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+
+            <p>
+                &copy; 2026 Travel Explorer.
+                All Rights Reserved.
+            </p>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>
