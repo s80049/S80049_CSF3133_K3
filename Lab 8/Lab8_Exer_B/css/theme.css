@@ -1,0 +1,132 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap');
+
+/* Bootstrap Theme Variables */
+:root {
+    --bs-primary: #6D28D9;
+    --bs-primary-rgb: 109, 40, 217;
+    --bs-body-font-family: 'Roboto', sans-serif;
+
+    --brand-purple: #6D28D9;
+    --brand-dark: #241052;
+    --brand-light: #F5F3FF;
+}
+
+/* General Styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: var(--brand-purple);
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    text-align: center;
+    font-weight: 600;
+}
+
+.nav-link.active {
+    color: #FFD43B !important;
+    border-bottom: 2px solid #FFD43B;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(120deg, #241052, #6D28D9);
+    color: white;
+    padding: 65px 0;
+}
+
+.hero-image {
+    background: #241052;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+    border-radius: 10px;
+}
+
+/* Product Cards */
+.card {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Product Images */
+.product-image {
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+}
+
+.mouse-image {
+    background: linear-gradient(135deg, #c4a5ff, #7c3aed);
+}
+
+.hub-image {
+    background: linear-gradient(135deg, #f2b544, #9333a8);
+}
+
+.stand-image {
+    background: linear-gradient(135deg, #a5b4fc, #24205b);
+}
+
+/* Product Price */
+.price {
+    color: var(--brand-purple);
+    font-weight: 600;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--brand-purple);
+    border-color: var(--brand-purple);
+}
+
+.btn-primary:hover {
+    background-color: #4C1D95;
+    border-color: #4C1D95;
+}
+
+/* Contact Section */
+.contact-section {
+    background-color: var(--brand-light);
+}
+
+/* Footer */
+footer {
+    background-color: var(--brand-dark);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section {
+        text-align: center;
+        padding: 40px 0;
+    }
+
+    .hero-image {
+        margin-top: 25px;
+    }
+}
