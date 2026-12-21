@@ -1,0 +1,234 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* GENERAL STYLING */
+:root {
+    --brand: #0d6efd;
+    --brand-dark: #102a43;
+    --light-bg: #f4f7fb;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.7;
+}
+
+section {
+    scroll-margin-top: 70px;
+}
+
+
+/* NAVIGATION BAR */
+.navbar {
+    background-color: var(--brand-dark);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 1.3rem;
+}
+
+.navbar .nav-link {
+    color: white;
+    margin-left: 15px;
+    transition: color 0.3s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #66b2ff;
+}
+
+
+/* HOME PAGE */
+.hero-section {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background: linear-gradient(
+        rgba(16, 42, 67, 0.85),
+        rgba(16, 42, 67, 0.85)
+    ),
+    linear-gradient(135deg, #0d6efd, #102a43);
+    padding: 100px 20px;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+
+/* COMPANY HIGHLIGHTS */
+.highlights-section {
+    background-color: white;
+}
+
+.highlight-icon {
+    font-size: 45px;
+    color: var(--brand);
+    margin-bottom: 15px;
+}
+
+.highlights-section h5 {
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+
+/* ABOUT PAGE */
+.about-section {
+    background-color: var(--light-bg);
+}
+
+.about-section h2 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.about-section h5 {
+    color: var(--brand);
+    font-weight: 600;
+}
+
+.about-image {
+    min-height: 300px;
+    background: linear-gradient(135deg, #0d6efd, #102a43);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-image i {
+    font-size: 120px;
+    color: white;
+}
+
+
+/* SERVICES PAGE */
+.services-section {
+    background-color: white;
+}
+
+.services-section h2 {
+    font-weight: 700;
+}
+
+.service-card {
+    border: none;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.service-icon {
+    font-size: 50px;
+    color: var(--brand);
+    margin-bottom: 15px;
+}
+
+.service-card h5 {
+    font-weight: 600;
+    margin: 15px 0;
+}
+
+
+/* CONTACT PAGE */
+.contact-section {
+    background-color: var(--light-bg);
+}
+
+.contact-section h2 {
+    font-weight: 700;
+}
+
+.contact-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form-control {
+    padding: 12px;
+}
+
+.form-control:focus {
+    border-color: var(--brand);
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+
+/* BUTTONS */
+.btn-primary {
+    background-color: var(--brand);
+    border-color: var(--brand);
+    padding: 10px 22px;
+    font-weight: 500;
+}
+
+.btn-primary:hover {
+    background-color: #084298;
+    border-color: #084298;
+}
+
+
+/* FOOTER */
+.footer-section {
+    background-color: var(--brand-dark);
+    color: white;
+}
+
+.footer-section h5 {
+    font-weight: 600;
+}
+
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    .hero-section {
+        min-height: 450px;
+    }
+
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .hero-section p {
+        font-size: 1rem;
+    }
+
+    .about-image {
+        min-height: 220px;
+    }
+
+    .about-image i {
+        font-size: 90px;
+    }
+
+    .contact-card {
+        padding: 20px;
+    }
+
+}
