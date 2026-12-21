@@ -1,0 +1,193 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+/* Main Header */
+header {
+    max-width: 1100px;
+    margin: 0 auto 35px;
+    padding: 55px 30px;
+    text-align: center;
+    background: linear-gradient(135deg, #0f172a, #164e63);
+    color: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+}
+
+header h1 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    letter-spacing: -0.8px;
+}
+
+header h2 {
+    font-size: 17px;
+    font-weight: 500;
+    color: #67e8f9;
+}
+
+header hr {
+    width: 60px;
+    margin: 25px auto 0;
+    border: none;
+    height: 3px;
+    background: #22d3ee;
+    border-radius: 10px;
+}
+
+/* Sections */
+section {
+    max-width: 1100px;
+    margin: 0 auto 30px;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+    border: 1px solid #e2e8f0;
+}
+
+section h2 {
+    font-size: 21px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 20px;
+    padding-left: 13px;
+    border-left: 4px solid #0891b2;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: none;
+    overflow: hidden;
+    font-size: 14px;
+}
+
+th {
+    background: #0f172a;
+    color: white;
+    text-align: left;
+    font-weight: 600;
+    padding: 15px 18px;
+}
+
+td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #475569;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Student Information Table */
+section:first-of-type table {
+    max-width: 650px;
+}
+
+section:first-of-type th {
+    width: 35%;
+    background: #f1f5f9;
+    color: #0f172a;
+}
+
+section:first-of-type td {
+    color: #334155;
+    font-weight: 500;
+}
+
+/* Table Hover Effect */
+section:not(:first-of-type) tbody tr:hover {
+    background: #ecfeff;
+    transition: 0.2s ease;
+}
+
+/* Links */
+a {
+    display: inline-block;
+    text-decoration: none;
+    color: #0891b2;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+a:hover {
+    color: #0e7490;
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    max-width: 1100px;
+    margin: 35px auto 0;
+    padding: 25px;
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+    border-top: 1px solid #cbd5e1;
+}
+
+/* Horizontal Lines */
+body > hr {
+    display: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    header {
+        padding: 40px 20px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    header h2 {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 20px 15px;
+    }
+
+    section h2 {
+        font-size: 18px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 12px 10px;
+    }
+
+    a {
+        font-size: 12px;
+    }
+}
