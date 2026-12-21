@@ -1,0 +1,238 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap');
+
+/* Bootstrap Theme Customization */
+:root {
+    --bs-primary: #0E7490;
+    --bs-primary-rgb: 14, 116, 144;
+    --bs-body-font-family: 'Poppins', sans-serif;
+    --bs-body-color: #22333B;
+
+    --brand: #0E7490;
+    --brand-dark: #0B3C49;
+    --brand-sand: #FDF6E7;
+    --brand-accent: #F2B544;
+}
+
+/* General Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: var(--brand);
+}
+
+.navbar-brand {
+    font-weight: 600;
+}
+
+.logo {
+    color: var(--brand-accent);
+    font-size: 1.3rem;
+}
+
+.navbar .nav-link.active {
+    color: var(--brand-accent);
+    border-bottom: 2px solid var(--brand-accent);
+}
+
+/* Custom Button */
+.btn-brand {
+    background-color: var(--brand-accent);
+    color: var(--brand-dark);
+    border: none;
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 400;
+    padding: 8px 14px;
+}
+
+.btn-brand:hover {
+    background-color: #dda02c;
+    color: var(--brand-dark);
+}
+
+/* Hero Carousel */
+.hero-slide {
+    min-height: 450px;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-shadow: 2px 2px 5px #000;
+}
+
+.hero-content {
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    text-align: center;
+}
+
+/* Slide 1 */
+.slide-one {
+    background-image: linear-gradient(
+        rgba(11, 60, 73, 0.65),
+        rgba(11, 60, 73, 0.65)
+    ), linear-gradient(135deg, #0E7490, #0B3C49);
+}
+
+/* Slide 2 */
+.slide-two {
+    background-image: linear-gradient(
+        rgba(11, 60, 73, 0.65),
+        rgba(11, 60, 73, 0.65)
+    ), linear-gradient(135deg, #4d9ca7, #174d5b);
+}
+
+/* Slide 3 */
+.slide-three {
+    background-image: linear-gradient(
+        rgba(11, 60, 73, 0.65),
+        rgba(11, 60, 73, 0.65)
+    ), linear-gradient(135deg, #237d91, #092f40);
+}
+
+.hero-content {
+    padding: 30px;
+}
+
+/* Section Heading */
+.heading-line {
+    width: 55px;
+    height: 3px;
+    background-color: var(--brand-accent);
+    margin-bottom: 20px;
+}
+
+/* About Illustration */
+.about-image {
+    height: 250px;
+    background: #b9e2e7;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.sun {
+    width: 55px;
+    height: 55px;
+    background: #F2B544;
+    border-radius: 50%;
+    position: absolute;
+    right: 50px;
+    top: 35px;
+}
+
+.mountain {
+    position: absolute;
+    bottom: 55px;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    background: #0B3C49;
+    clip-path: polygon(0 100%, 35% 15%, 60% 100%);
+}
+
+.sea {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 65px;
+    background: #0E7490;
+}
+
+/* Rooms Section */
+.rooms-section {
+    background-color: var(--brand-sand);
+}
+
+.room-image {
+    height: 170px;
+    background-size: cover;
+    background-position: center;
+}
+
+.room-one {
+    background-image: linear-gradient(135deg, #8bd0d5, #167d98);
+}
+
+.room-two {
+    background-image: linear-gradient(135deg, #F2B544, #438f86);
+}
+
+.room-three {
+    background-image: linear-gradient(135deg, #8cc4ce, #164d60);
+}
+
+.card {
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.popular-room {
+    border: 2px solid var(--brand);
+}
+
+.card-footer {
+    background-color: white;
+}
+
+/* FAQ */
+.accordion-button:not(.collapsed) {
+    background-color: #d9edf0;
+    color: var(--brand-dark);
+}
+
+/* Booking Form */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--brand);
+    box-shadow: 0 0 0 0.2rem rgba(14, 116, 144, 0.2);
+}
+
+/* Footer */
+.site-footer {
+    background-color: var(--brand-dark);
+    color: white;
+    padding: 40px 0 20px;
+}
+
+.site-footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: var(--brand-accent);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-slide {
+        min-height: 350px;
+    }
+
+    .hero-slide h1 {
+        font-size: 2rem;
+    }
+
+    .about-image {
+        margin-top: 15px;
+    }
+}
